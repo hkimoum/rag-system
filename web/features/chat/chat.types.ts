@@ -13,4 +13,4 @@ export type ChatMessage = UIMessage<
 
 export type ChatPart = ChatMessage["parts"][number];
 
-export type ToolPart = Extract<ChatPart, { type: "tool-runCommand" }>;
+export type ToolPart = Extract<ChatPart, { type: "tool-runCommand" | "tool-searchWeb" }>;

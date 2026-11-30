@@ -7,7 +7,7 @@ export default function StepRow({ part, streaming }: { part: ChatPart; streaming
         return <ReasoningRow text={part.text} running={part.state === "streaming"} />;
     }
 
-    if (part.type === "tool-runCommand") {
+    if (part.type === "tool-runCommand" || part.type === "tool-searchWeb") {
         return <ToolRow part={part} streaming={streaming} />;
     }
 

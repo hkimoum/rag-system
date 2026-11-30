@@ -1,3 +1,4 @@
+import { Markdown } from "@/components/markdown";
 import { Bubble, BubbleContent } from "@/components/ui/bubble";
 import { Message, MessageContent } from "@/components/ui/message";
 import {
@@ -9,7 +10,6 @@ import {
 } from "@/components/ui/message-scroller";
 import { Trace } from "@/components/ui/trace";
 import StepRow from "@/features/chat/components/step-row";
-import { Markdown } from "@/features/messages/components/markdown";
 import { getMessageText } from "@/lib/ai";
 import { MESSAGE_ANIMATIONS } from "@/lib/message-animation";
 import type { UIMessage } from "@ai-sdk/react";
@@ -54,7 +54,10 @@ export default function MessagesList({ messages, busy }: MessagesListProps) {
 
                         const streaming = busy && message === messages.at(-1);
                         const steps = message.parts.filter(
-                            part => part.type === "reasoning" || part.type === "tool-runCommand",
+                            part =>
+                                part.type === "reasoning" ||
+                                part.type === "tool-runCommand" ||
+                                part.type === "tool-searchWeb",
                         );
                         const reply = getMessageText(message);
 
