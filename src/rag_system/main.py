@@ -24,7 +24,7 @@ app.add_middleware(
 
 
 class ChatRequest(BaseModel):
-    messages: list[dict]  # UI messages from useChat
+    messages: list[dict]
 
 
 def last_user_text(messages: list[dict]) -> str:
@@ -32,6 +32,30 @@ def last_user_text(messages: list[dict]) -> str:
         if m.get("role") == "user":
             return "".join(p.get("text", "") for p in m.get("parts", []) if p.get("type") == "text")
     return ""
+
+
+def tool_output_content(output):
+    if hasattr(output, "content"):
+        content = output.content
+    elif isinstance(output, dict):
+        content = output.get("content")
+    else:
+        content = output
+
+    if isinstance(content, str):
+        try:
+            return json.loads(content)
+        except json.JSONDecodeError:
+            pass
+    return content
+
+
+@router.post("/sse")
+async def sse():
+    input = {"messages": [{"role": "user", "content": "What is Hepheos ?"}]}
+
+    async for event in await agent.astream_events(input, version="v3"):
+        yield event
 
 
 @router.post("/chat", response_class=EventSourceResponse)
@@ -42,7 +66,6 @@ async def chat(request: ChatRequest, response: Response) -> AsyncIterator[Server
     input = {"messages": [{"role": "user", "content": user_input}]}
 
     async for event in await agent.astream_events(input, version="v3"):
-        # yield event
         if event["method"] == "messages":
             data = event["params"]["data"]
             payload = data[0] if isinstance(data, (tuple, list)) else data
@@ -110,31 +133,14 @@ async def chat(request: ChatRequest, response: Response) -> AsyncIterator[Server
                     }
                 )
             if kind == "tool-finished":
-                output = payload.get("output")
-
-                # Normalize: ToolMessage object, dict, or raw value
-                if hasattr(output, "content"):  # ToolMessage instance
-                    content = output.content
-                elif isinstance(output, dict):  # serialized ToolMessage
-                    content = output.get("content")
-                else:
-                    content = output
-
-                # Optional: parse JSON strings into structured data
-                if isinstance(content, str):
-                    try:
-                        content = json.loads(content)
-                    except json.JSONDecodeError:
-                        pass  # keep as plain text
-
                 yield ServerSentEvent(
                     data={
                         "type": "tool-output-available",
                         "toolCallId": payload.get("tool_call_id"),
-                        "output": content,
+                        "output": tool_output_content(payload.get("output")),
                     }
                 )
-                
+
     yield ServerSentEvent(raw_data="[DONE]")
 
 
