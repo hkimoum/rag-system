@@ -19,8 +19,6 @@ LONG_ANSWER_REQUEST = build_chat_request("Write a 1500 word essay on the history
 
 
 class MistralTokenRecorder(AsyncCallbackHandler):
-    """Counts the tokens Mistral streams back and notes whether the generation completed."""
-
     def __init__(self) -> None:
         self.tokens_received = 0
         self.completed = threading.Event()

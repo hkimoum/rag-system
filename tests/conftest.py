@@ -20,7 +20,6 @@ def find_free_port() -> int:
 
 
 def read_text_chunks(response: httpx.Response, count: int) -> None:
-    """Read the SSE response until `count` text chunks have arrived."""
     seen = 0
     for line in response.iter_lines():
         if "text-delta" in line:
@@ -32,7 +31,6 @@ def read_text_chunks(response: httpx.Response, count: int) -> None:
 
 @pytest.fixture
 def serve_agent(monkeypatch: pytest.MonkeyPatch) -> Iterator[Callable[[object], str]]:
-    """Serve the real FastAPI app on a local port with `agent` swapped in; returns the base URL."""
     monkeypatch.setenv("MISTRAL_API_KEY", os.environ.get("MISTRAL_API_KEY", "test-key"))
     servers: list[tuple[uvicorn.Server, threading.Thread]] = []
 

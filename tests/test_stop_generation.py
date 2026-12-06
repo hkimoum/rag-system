@@ -16,8 +16,6 @@ CHAT_REQUEST = build_chat_request("explain something long")
 
 
 class SlowTokenRecorder(AsyncCallbackHandler):
-    """Slows the fake model to a realistic pace and records how its generation ended."""
-
     def __init__(self) -> None:
         self.tokens_generated = 0
         self.finished = threading.Event()
