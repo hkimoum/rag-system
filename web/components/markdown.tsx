@@ -26,7 +26,6 @@ function MarkdownCodeBlock({
   code: string
   language: string
 }) {
-  // True while the closing fence has not arrived yet.
   const incomplete = useIsCodeFenceIncomplete()
   const lines = useHighlightedCode(code, language)
 
@@ -53,7 +52,7 @@ function MarkdownCode({
   children,
   ...props
 }: React.ComponentProps<"code"> & ExtraProps) {
-  // Streamdown marks fenced code with data-block. Inline code stays inline.
+  // Streamdown marks fenced code with data-block.
   if (!("data-block" in props)) {
     return (
       <code
@@ -76,7 +75,6 @@ function MarkdownCode({
   )
 }
 
-// Streamdown memoizes on components, so keep the default stable.
 const DEFAULT_COMPONENTS = { code: MarkdownCode }
 
 function Markdown({

@@ -1,10 +1,9 @@
+import type { ChatMessage } from "@/features/chat/chat.types";
 import EmptyMessages from "@/features/messages/components/empty-messages";
 import MessagesList from "@/features/messages/components/messages-list";
-import type { UIMessage } from "@ai-sdk/react";
-import type { UIDataTypes, UITools } from "ai";
 
 interface ChatMessagesProps {
-    messages: UIMessage<unknown, UIDataTypes, UITools>[];
+    messages: ChatMessage[];
     busy: boolean;
 }
 

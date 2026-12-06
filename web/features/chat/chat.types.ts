@@ -1,16 +1,19 @@
-import type { UIDataTypes, UIMessage } from "ai";
+import type { UIMessage } from "ai";
 
-export type ChatMessage = UIMessage<
-    unknown,
-    UIDataTypes,
-    {
-        runCommand: {
-            input: { command: string };
-            output: { stdout: string };
-        };
-    }
->;
+export interface Todo {
+    content: string;
+    status: "pending" | "in_progress" | "completed";
+}
 
+export interface ChatMetadata {
+    model?: string;
+    usage?: { input_tokens?: number; output_tokens?: number; total_tokens?: number };
+}
+
+export type ChatDataParts = {
+    todos: Todo[];
+    "non-standard": unknown;
+};
+
+export type ChatMessage = UIMessage<ChatMetadata, ChatDataParts>;
 export type ChatPart = ChatMessage["parts"][number];
-
-export type ToolPart = Extract<ChatPart, { type: "tool-runCommand" | "tool-searchWeb" }>;

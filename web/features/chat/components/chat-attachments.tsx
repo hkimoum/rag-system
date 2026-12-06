@@ -8,7 +8,6 @@ import {
 import { InputGroupButton } from "@/components/ui/input-group";
 import { GlobeIcon, PaperclipIcon, PlusIcon, TelescopeIcon } from "lucide-react";
 
-// No Logic for now, only UI.
 export default function ChatAttachments() {
     return (
         <DropdownMenu>
