@@ -7,6 +7,7 @@ import PlanRow from "@/features/chat/components/plan-row";
 import ReasoningRow from "@/features/chat/components/reasoning-row";
 import SourcesRow from "@/features/chat/components/sources-row";
 import ToolRow from "@/features/chat/components/tool-row";
+import { groupMessageParts } from "@/lib/utils/group-message-parts";
 import { isToolUIPart } from "ai";
 
 function TracePart({ part, running }: { part: ChatPart; running: boolean }) {
@@ -14,25 +15,6 @@ function TracePart({ part, running }: { part: ChatPart; running: boolean }) {
     if (part.type === "data-todos") return <PlanRow todos={part.data} />;
     if (isToolUIPart(part)) return <ToolRow part={part} />;
     return null;
-}
-
-function isTracePart(part: ChatPart) {
-    return part.type === "reasoning" || part.type === "data-todos" || isToolUIPart(part);
-}
-
-const HIDDEN_PART_TYPES = new Set(["step-start", "source-url", "data-non-standard"]);
-
-type Block = { kind: "trace"; parts: ChatPart[] } | { kind: "part"; part: ChatPart };
-
-function groupParts(parts: ChatPart[]): Block[] {
-    const blocks: Block[] = [];
-    for (const part of parts.filter(part => !HIDDEN_PART_TYPES.has(part.type))) {
-        const last = blocks.at(-1);
-        if (isTracePart(part) && last?.kind === "trace") last.parts.push(part);
-        else if (isTracePart(part)) blocks.push({ kind: "trace", parts: [part] });
-        else blocks.push({ kind: "part", part });
-    }
-    return blocks;
 }
 
 function PartBlock({ part }: { part: ChatPart }) {
@@ -53,7 +35,7 @@ function PartBlock({ part }: { part: ChatPart }) {
 
 export default function AssistantMessageItem({ message, isStreaming }: { message: ChatMessage; isStreaming: boolean }) {
     const sources = message.parts.filter(part => part.type === "source-url");
-    const blocks = groupParts(message.parts);
+    const blocks = groupMessageParts(message.parts);
     if (blocks.length === 0 && sources.length === 0) return null;
 
     return (
