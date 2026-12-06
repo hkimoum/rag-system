@@ -1,13 +1,6 @@
-import os
-from functools import cache
 from typing import Literal
 
-from tavily import TavilyClient
-
-
-@cache
-def tavily_client() -> TavilyClient:
-    return TavilyClient(api_key=os.environ["TAVILY_API_KEY"])
+from rag_system.utils.tavily import tavily_client
 
 
 def internet_search(

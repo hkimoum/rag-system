@@ -1,4 +1,5 @@
 import {
+    Trace,
     TraceCollapsible,
     TraceCollapsibleContent,
     TraceCollapsibleTrigger,
@@ -7,7 +8,7 @@ import {
     TraceTitle,
 } from "@/components/ui/trace";
 import type { SourceUrlUIPart } from "ai";
-import { GlobeIcon } from "lucide-react";
+import { ArrowUpRightIcon, GlobeIcon } from "lucide-react";
 
 export default function SourcesRow({ sources }: { sources: SourceUrlUIPart[] }) {
     return (
@@ -21,15 +22,21 @@ export default function SourcesRow({ sources }: { sources: SourceUrlUIPart[] }) 
                 </TraceLine>
             </TraceCollapsibleTrigger>
             <TraceCollapsibleContent>
-                <ul className="flex flex-col gap-1 text-sm">
+                <Trace>
                     {sources.map(source => (
-                        <li key={source.sourceId}>
-                            <a href={source.url} target="_blank" rel="noreferrer" className="underline-offset-4 hover:underline">
-                                {source.title ?? source.url}
-                            </a>
-                        </li>
+                        <a key={source.url} href={source.url} target="_blank" rel="noreferrer">
+                            <TraceLine>
+                                <TraceTitle>
+                                    {source.title ?? new URL(source.url).hostname}
+                                    <span className="sr-only"> (opens in a new tab)</span>
+                                </TraceTitle>
+                                <TraceIcon>
+                                    <ArrowUpRightIcon />
+                                </TraceIcon>
+                            </TraceLine>
+                        </a>
                     ))}
-                </ul>
+                </Trace>
             </TraceCollapsibleContent>
         </TraceCollapsible>
     );
