@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from rag-system!")
+from dotenv import load_dotenv
+
+load_dotenv()

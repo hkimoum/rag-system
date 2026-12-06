@@ -1,5 +1,5 @@
 import type { UIMessage } from "ai";
 
-export function getMessageText(message: Pick<UIMessage, "parts">) {
-    return message.parts.reduce((text, part) => (part.type === "text" ? text + part.text : text), "");
+export function getMessageText(message: UIMessage): string {
+    return message.parts.map(part => (part.type === "text" ? part.text : "")).join("");
 }

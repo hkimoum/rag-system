@@ -1,0 +1,6 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./src/rag_system/agent/agent.py:agent"
+  }
+}

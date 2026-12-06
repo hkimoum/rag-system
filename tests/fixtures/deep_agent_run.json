@@ -1,0 +1,6775 @@
+[
+ {
+  "type": "event",
+  "method": "values",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568296573,
+   "data": {
+    "messages": [
+     "content='Use write_todos to plan, then do one internet_search about what Hepheos is, then answer in 2 sentences.' additional_kwargs={} response_metadata={} id='9774da8b-4e15-467d-8b08-33b8be17185a'"
+    ],
+    "files": {}
+   },
+   "interrupts": []
+  },
+  "seq": 1
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297117,
+   "data": [
+    {
+     "event": "message-start",
+     "role": "ai",
+     "id": "lc_run--01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf",
+     "metadata": {
+      "provider": "mistralai"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 2
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297118,
+   "data": [
+    {
+     "event": "content-block-start",
+     "index": 0,
+     "content": {
+      "type": "reasoning",
+      "reasoning": ""
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 3
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297118,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "I"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 4
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297133,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " need to plan"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 5
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297152,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " this"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 6
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297170,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " task first using write"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 7
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297180,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "_todos, then"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 8
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297194,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " perform"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 9
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297209,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " an internet search about"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 10
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297223,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " what"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 11
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297239,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " Hepheos is"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 12
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297265,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": ", and finally answer"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 13
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297280,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " the question in "
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 14
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297282,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "2 sentences.\n\n"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 15
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297304,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "Let me start by"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 16
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297317,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " planning"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 17
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297329,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " with"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 18
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297346,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " write_todos."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 19
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297382,
+   "data": [
+    {
+     "event": "content-block-start",
+     "index": 1,
+     "content": {
+      "type": "text",
+      "text": ""
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 20
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297382,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "I"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 21
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297390,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "'ll help"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 22
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297405,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " you plan this task"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 23
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297417,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": ", search"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 24
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297434,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " for information"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 25
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297481,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " about Hepheos"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 26
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297481,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": ", and then provide"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 27
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297481,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " a concise answer."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 28
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297910,
+   "data": [
+    {
+     "event": "content-block-start",
+     "index": 2,
+     "content": {
+      "type": "tool_call",
+      "name": "write_todos",
+      "id": "Ya36EjtrJ",
+      "args": {}
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 29
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297910,
+   "data": [
+    {
+     "event": "content-block-start",
+     "index": 3,
+     "content": {
+      "type": "tool_call",
+      "name": "internet_search",
+      "id": "WqesmUFyc",
+      "args": {}
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 30
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297917,
+   "data": [
+    {
+     "event": "content-block-finish",
+     "index": 0,
+     "content": {
+      "type": "reasoning",
+      "reasoning": "I need to plan this task first using write_todos, then perform an internet search about what Hepheos is, and finally answer the question in 2 sentences.\n\nLet me start by planning with write_todos.",
+      "index": 0
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 31
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297917,
+   "data": [
+    {
+     "event": "content-block-finish",
+     "index": 1,
+     "content": {
+      "type": "text",
+      "text": "I'll help you plan this task, search for information about Hepheos, and then provide a concise answer.",
+      "index": 1
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 32
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297918,
+   "data": [
+    {
+     "event": "content-block-finish",
+     "index": 2,
+     "content": {
+      "type": "tool_call",
+      "name": "write_todos",
+      "args": {
+       "content": "1. Plan the task: Use write_todos to outline steps.\n2. Perform internet_search about what Hepheos is.\n3. Answer the question in 2 sentences."
+      },
+      "id": "Ya36EjtrJ"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 33
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297918,
+   "data": [
+    {
+     "event": "content-block-finish",
+     "index": 3,
+     "content": {
+      "type": "tool_call",
+      "name": "internet_search",
+      "args": {
+       "query": "What is Hepheos",
+       "max_results": 5
+      },
+      "id": "WqesmUFyc"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 34
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297918,
+   "data": [
+    {
+     "event": "message-finish",
+     "finish_reason": "tool_calls",
+     "usage": {
+      "input_tokens": 2772,
+      "output_tokens": 140,
+      "total_tokens": 2912
+     },
+     "metadata": {
+      "model_provider": "mistralai",
+      "model_name": "mistral-small-latest",
+      "finish_reason": "tool_calls"
+     },
+     "additional_kwargs": {
+      "tool_calls": [
+       {
+        "id": "Ya36EjtrJ",
+        "type": "function",
+        "function": {
+         "name": "write_todos",
+         "arguments": "{\"content\": \"1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.\"}"
+        },
+        "index": 0
+       },
+       {
+        "id": "WqesmUFyc",
+        "type": "function",
+        "function": {
+         "name": "internet_search",
+         "arguments": "{\"query\": \"What is Hepheos\", \"max_results\": 5}"
+        },
+        "index": 1
+       }
+      ]
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 2,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "checkpoint_ns": "model:b2d2832e-f6aa-d3e7-7913-7df2051b54a0",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf"
+    }
+   ]
+  },
+  "seq": 35
+ },
+ {
+  "type": "event",
+  "method": "values",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297922,
+   "data": {
+    "messages": [
+     "content='Use write_todos to plan, then do one internet_search about what Hepheos is, then answer in 2 sentences.' additional_kwargs={} response_metadata={} id='9774da8b-4e15-467d-8b08-33b8be17185a'",
+     "content=[{'type': 'reasoning', 'reasoning': 'I need to plan this task first using write_todos, then perform an internet search about what Hepheos is, and finally answer the question in 2 sentences.\\n\\nLet me start by planning with write_todos.', 'index': 0}, {'type': 'text', 'text': \"I'll help you plan this task, search for information about Hepheos, and then provide a concise answer.\", 'index': 1}, {'type': 'tool_call', 'name': 'write_todos', 'args': {'content': '1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.'}, 'id': 'Ya36EjtrJ'}, {'type': 'tool_call', 'name': 'internet_search', 'args': {'query': 'What is Hepheos', 'max_results': 5}, 'id': 'WqesmUFyc'}] additional_kwargs={'tool_calls': [{'id': 'Ya36EjtrJ', 'type': 'function', 'function': {'name': 'write_todos', 'arguments': '{\"content\": \"1. Plan the task: Use write_todos to outline steps.\\\\n2. Perform internet_search about what Hepheos is.\\\\n3. Answer the question in 2 sentences.\"}'}, 'index': 0}, {'id': 'WqesmUFyc', 'type': 'function', 'function': {'name': 'internet_search', 'arguments': '{\"query\": \"What is Hepheos\", \"max_results\": 5}'}, 'index': 1}]} response_metadata={'model_provider': 'mistralai', 'model_name': 'mistral-small-latest', 'finish_reason': 'tool_calls', 'output_version': 'v1'} id='lc_run--01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf' tool_calls=[{'name': 'write_todos', 'args': {'content': '1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.'}, 'id': 'Ya36EjtrJ', 'type': 'tool_call'}, {'name': 'internet_search', 'args': {'query': 'What is Hepheos', 'max_results': 5}, 'id': 'WqesmUFyc', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2772, 'output_tokens': 140, 'total_tokens': 2912}"
+    ],
+    "files": {}
+   },
+   "interrupts": []
+  },
+  "seq": 36
+ },
+ {
+  "type": "event",
+  "method": "tools",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568297924,
+   "data": {
+    "event": "tool-started",
+    "tool_call_id": "WqesmUFyc",
+    "tool_name": "internet_search",
+    "input": {
+     "query": "What is Hepheos",
+     "max_results": 5
+    }
+   }
+  },
+  "seq": 37
+ },
+ {
+  "type": "event",
+  "method": "tools",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568300340,
+   "data": {
+    "event": "tool-finished",
+    "tool_call_id": "WqesmUFyc",
+    "output": {
+     "content": "{\"query\": \"What is Hepheos\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.cbinsights.com/company/hepheos\", \"title\": \"Hepheos - Products, Competitors, Financials, Employees, Headquarters Locations\", \"score\": 0.8484707, \"content\": \"## About Hepheos\\n\\nHepheos is a digital transformation consultancy that provides services in software engineering, artificial intelligence, automation, and cybersecurity. The company offers agile project management, software development and integration, AI development and integration, and cybersecurity development and integration. Hepheos serves sectors that require digital solutions in software engineering, AI, automation, and cybersecurity. It is based in Mohammedia, Morocco. [...] ## Headquarters Location\\n\\nPlace Mohamed V\\n\\nMohammedia,\\n\\nMorocco\\n\\nLoading...\\n\\nLoading...\\n\\n### Hepheos Frequently Asked Questions (FAQ)\\n\\n- Where is Hepheos's headquarters?\\n  \\n  Hepheos's headquarters is located at Place Mohamed V, Mohammedia.\\n- Who are Hepheos's competitors?\\n  \\n  Competitors of Hepheos include Obelance, Genesis Digital Solutions, Aprendio, Ember AI, Stellar and 7 more.\\n\\nLoading...\\n\\nLoading... [...] Hepheos company logo\\n\\n# Hepheos\\n\\nhepheos.com\\n\\n## About Hepheos\", \"raw_content\": null, \"id\": \"170314-00\"}, {\"url\": \"https://tavily.com/knowledge/company/m5ZWeupAy2TX\", \"title\": \"Hepheos\", \"content\": \"# Hepheos\\nID: m5ZWeupAy2TX\\nWebsite: www.hepheos.com\\nHeadquarters: Mohammedia, Morocco\\nLinkedIn: www.linkedin.com/company/hepheos \u00b7 47 followers\\nIndustry: IT Services and IT Consulting\\nCompany type: Partnership\\nBusiness model: B2B\\nSaaS: no\\nDescription: Hepheos is an independent partner in digital transformation, providing AI solutions to address the challenges of businesses. [...] ## Products and services\\nBusiness areas: Artificial Intelligence Consulting, Digital Transformation Services, Business Process Automation, Digital Experience Development\\nProducts: AI Agent Development and Deployment, Document Extraction Automation, Request Qualification Automation, Level 1 Support Automation, Reporting Automation, Project Management and Governance Services, Digital Portal Development, Customer Portal Development, Partner Portal Development, Intranet Development [...] ## Technology\\n- Detected: 3\\n- grafana \u00b7 last seen 2026-08-10\\n- docker \u00b7 last seen 2026-08-10\\n- prometheus \u00b7 last seen 2026-08-10\\n\\n## Reputation\\n- Open roles: 0\", \"score\": 0.82741016, \"raw_content\": null, \"id\": \"062ebf-01\"}, {\"url\": \"https://hepheos.com/contact\", \"title\": \"Contact - Hepheos\", \"score\": 0.713731, \"content\": \"Logo\\n\\nCatalyseur d'innovations num\u00e9riques. Automatisation, pilotage de projet et exp\u00e9rience digitale.\\n\\nEXPERTISES\\n\\nAgents IA Exp\u00e9rience digitale Conduite de projet\\n\\n[Nous \u00e9crire](/contact) Mohamm\u00e9dia, Maroc\\n\\n\u00a9 2026 Hepheos \u2014 Tous droits r\u00e9serv\u00e9s [...] Logo\\n\\n# Engageons le dialogue\\n\\nD\u00e9crivez votre besoin \u00e0 notre IA conversationnelle : elle vous oriente, qualifie votre projet et pr\u00e9pare l'\u00e9change avec nos experts.\\n\\n### Suivez-nous\\n\\nNos publications, offres et retours d'exp\u00e9rience, l\u00e0 o\u00f9 vous \u00eates d\u00e9j\u00e0.\\n\\n   LinkedIn Actualit\u00e9s & publications\\n\\nNOS IMPLANTATIONS\\n\\n### Deux bureaux, une seule \u00e9quipe\\n\\nNos consultants travaillent en continuit\u00e9 entre le Maroc et la France, sur le m\u00eame fuseau de travail.\\n\\nLogo\", \"raw_content\": null, \"id\": \"92c1bd-02\"}, {\"url\": \"https://hepheos.com\", \"title\": \"L'Intelligence Artificielle au service de vos \u00e9quipes - Hepheos\", \"score\": 0.7068991, \"content\": \"Logo\\n\\nCatalyseur d'innovations num\u00e9riques. Automatisation, pilotage de projet et exp\u00e9rience digitale.\\n\\nAgents IA Exp\u00e9rience digitale Conduite de projet\\n\\n[Nous \u00e9crire](/contact) Mohamm\u00e9dia, Maroc\\n\\n\u00a9 2026 Hepheos \u2014 Tous droits r\u00e9serv\u00e9s [...] ## Un partenaire ind\u00e9pendant, \u00e0 taille humaine\\n\\n+15\\n\\nexperts IA & produit\\n\\n-40%\\n\\ntches r\u00e9p\u00e9titives\\n\\nx3\\n\\nmise en production\\n\\n100%\\n\\nsolutions auditables\\n\\nNOS ENGAGEMENTS\\n\\n## Nous pensons grand et nous livrons juste\\n\\n#### Partir de l'enjeu, pas de l'outil\\n\\nUn cadrage court, un cas d'usage prioritaire, une valeur mesurable avant tout engagement long.\\n\\n#### Transf\u00e9rer, pas retenir\\n\\nDocumentation vivante, mont\u00e9e en comp\u00e9tence de vos \u00e9quipes, autonomie vis\u00e9e d\u00e8s le premier sprint. [...] Logo\\n\\nCATALYSEUR D'INNOVATIONS NUM\u00c9RIQUES\\n\\n# Repousser le possible par\\n\\nNous sommes un partenaire ind\u00e9pendant de la transformation num\u00e9rique. Nous concevons des solutions qui d\u00e9passent les attentes \u2014 et qui restent entre les mains de vos \u00e9quipes.\\n\\nD\u00e9couvrir nos expertises Parler \u00e0 un expert\\n\\nImage d'article \u2014 agents IA en production\\n\\nREGARD\\n\\n### Ce que change vraiment un agent IA mis en production\", \"raw_content\": null, \"id\": \"6bd4f4-03\"}, {\"url\": \"https://theorg.com/org/hepheos\", \"title\": \"Hepheos | The Org\", \"score\": 0.4946062, \"content\": \"This company has no teams yet\\n\\nThis company has no offices yet\\n\\nSERHANT.\\n\\n13 followers\\n\\nMinist\u00e8re de l'Int\u00e9rieur\\n\\n5 followers\\n\\nFfern\\n\\n4 followers\\n\\nBrowserbase\\n\\n3 followers\\n\\nLimestone Digital\\n\\n2 followers\\n\\nTexas Democratic Party\\n\\nComfandi\\n\\n1 follower\\n\\nRiver Plate\\n\\nKandel Labs\\n\\nAKA Logistics\\n\\nWhizzbridge\\n\\nMarblism\", \"raw_content\": null, \"id\": \"120ce4-04\"}], \"response_time\": 2.06, \"request_id\": \"7714652d-0597-4d7f-aac9-08ac27284013\"}",
+     "status": "success"
+    }
+   }
+  },
+  "seq": 38
+ },
+ {
+  "type": "event",
+  "method": "values",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568300341,
+   "data": {
+    "messages": [
+     "content='Use write_todos to plan, then do one internet_search about what Hepheos is, then answer in 2 sentences.' additional_kwargs={} response_metadata={} id='9774da8b-4e15-467d-8b08-33b8be17185a'",
+     "content=[{'type': 'reasoning', 'reasoning': 'I need to plan this task first using write_todos, then perform an internet search about what Hepheos is, and finally answer the question in 2 sentences.\\n\\nLet me start by planning with write_todos.', 'index': 0}, {'type': 'text', 'text': \"I'll help you plan this task, search for information about Hepheos, and then provide a concise answer.\", 'index': 1}, {'type': 'tool_call', 'name': 'write_todos', 'args': {'content': '1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.'}, 'id': 'Ya36EjtrJ'}, {'type': 'tool_call', 'name': 'internet_search', 'args': {'query': 'What is Hepheos', 'max_results': 5}, 'id': 'WqesmUFyc'}] additional_kwargs={'tool_calls': [{'id': 'Ya36EjtrJ', 'type': 'function', 'function': {'name': 'write_todos', 'arguments': '{\"content\": \"1. Plan the task: Use write_todos to outline steps.\\\\n2. Perform internet_search about what Hepheos is.\\\\n3. Answer the question in 2 sentences.\"}'}, 'index': 0}, {'id': 'WqesmUFyc', 'type': 'function', 'function': {'name': 'internet_search', 'arguments': '{\"query\": \"What is Hepheos\", \"max_results\": 5}'}, 'index': 1}]} response_metadata={'model_provider': 'mistralai', 'model_name': 'mistral-small-latest', 'finish_reason': 'tool_calls', 'output_version': 'v1'} id='lc_run--01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf' tool_calls=[{'name': 'write_todos', 'args': {'content': '1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.'}, 'id': 'Ya36EjtrJ', 'type': 'tool_call'}, {'name': 'internet_search', 'args': {'query': 'What is Hepheos', 'max_results': 5}, 'id': 'WqesmUFyc', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2772, 'output_tokens': 140, 'total_tokens': 2912}",
+     "content='Error: write_todos is not a valid tool, try one of [ls, read_file, write_file, edit_file, delete, glob, grep, execute, task, internet_search].' name='write_todos' id='b57193d2-4c87-47b6-887b-f65354fb0217' tool_call_id='Ya36EjtrJ' status='error'",
+     "content='{\"query\": \"What is Hepheos\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.cbinsights.com/company/hepheos\", \"title\": \"Hepheos - Products, Competitors, Financials, Employees, Headquarters Locations\", \"score\": 0.8484707, \"content\": \"## About Hepheos\\\\n\\\\nHepheos is a digital transformation consultancy that provides services in software engineering, artificial intelligence, automation, and cybersecurity. The company offers agile project management, software development and integration, AI development and integration, and cybersecurity development and integration. Hepheos serves sectors that require digital solutions in software engineering, AI, automation, and cybersecurity. It is based in Mohammedia, Morocco. [...] ## Headquarters Location\\\\n\\\\nPlace Mohamed V\\\\n\\\\nMohammedia,\\\\n\\\\nMorocco\\\\n\\\\nLoading...\\\\n\\\\nLoading...\\\\n\\\\n### Hepheos Frequently Asked Questions (FAQ)\\\\n\\\\n- Where is Hepheos\\'s headquarters?\\\\n  \\\\n  Hepheos\\'s headquarters is located at Place Mohamed V, Mohammedia.\\\\n- Who are Hepheos\\'s competitors?\\\\n  \\\\n  Competitors of Hepheos include Obelance, Genesis Digital Solutions, Aprendio, Ember AI, Stellar and 7 more.\\\\n\\\\nLoading...\\\\n\\\\nLoading... [...] Hepheos company logo\\\\n\\\\n# Hepheos\\\\n\\\\nhepheos.com\\\\n\\\\n## About Hepheos\", \"raw_content\": null, \"id\": \"170314-00\"}, {\"url\": \"https://tavily.com/knowledge/company/m5ZWeupAy2TX\", \"title\": \"Hepheos\", \"content\": \"# Hepheos\\\\nID: m5ZWeupAy2TX\\\\nWebsite: www.hepheos.com\\\\nHeadquarters: Mohammedia, Morocco\\\\nLinkedIn: www.linkedin.com/company/hepheos \u00b7 47 followers\\\\nIndustry: IT Services and IT Consulting\\\\nCompany type: Partnership\\\\nBusiness model: B2B\\\\nSaaS: no\\\\nDescription: Hepheos is an independent partner in digital transformation, providing AI solutions to address the challenges of businesses. [...] ## Products and services\\\\nBusiness areas: Artificial Intelligence Consulting, Digital Transformation Services, Business Process Automation, Digital Experience Development\\\\nProducts: AI Agent Development and Deployment, Document Extraction Automation, Request Qualification Automation, Level 1 Support Automation, Reporting Automation, Project Management and Governance Services, Digital Portal Development, Customer Portal Development, Partner Portal Development, Intranet Development [...] ## Technology\\\\n- Detected: 3\\\\n- grafana \u00b7 last seen 2026-08-10\\\\n- docker \u00b7 last seen 2026-08-10\\\\n- prometheus \u00b7 last seen 2026-08-10\\\\n\\\\n## Reputation\\\\n- Open roles: 0\", \"score\": 0.82741016, \"raw_content\": null, \"id\": \"062ebf-01\"}, {\"url\": \"https://hepheos.com/contact\", \"title\": \"Contact - Hepheos\", \"score\": 0.713731, \"content\": \"Logo\\\\n\\\\nCatalyseur d\\'innovations num\u00e9riques. Automatisation, pilotage de projet et exp\u00e9rience digitale.\\\\n\\\\nEXPERTISES\\\\n\\\\nAgents IA Exp\u00e9rience digitale Conduite de projet\\\\n\\\\n[Nous \u00e9crire](/contact) Mohamm\u00e9dia, Maroc\\\\n\\\\n\u00a9 2026 Hepheos \u2014 Tous droits r\u00e9serv\u00e9s [...] Logo\\\\n\\\\n# Engageons le dialogue\\\\n\\\\nD\u00e9crivez votre besoin \u00e0 notre IA conversationnelle : elle vous oriente, qualifie votre projet et pr\u00e9pare l\\'\u00e9change avec nos experts.\\\\n\\\\n### Suivez-nous\\\\n\\\\nNos publications, offres et retours d\\'exp\u00e9rience, l\u00e0 o\u00f9 vous \u00eates d\u00e9j\u00e0.\\\\n\\\\n   LinkedIn Actualit\u00e9s & publications\\\\n\\\\nNOS IMPLANTATIONS\\\\n\\\\n### Deux bureaux, une seule \u00e9quipe\\\\n\\\\nNos consultants travaillent en continuit\u00e9 entre le Maroc et la France, sur le m\u00eame fuseau de travail.\\\\n\\\\nLogo\", \"raw_content\": null, \"id\": \"92c1bd-02\"}, {\"url\": \"https://hepheos.com\", \"title\": \"L\\'Intelligence Artificielle au service de vos \u00e9quipes - Hepheos\", \"score\": 0.7068991, \"content\": \"Logo\\\\n\\\\nCatalyseur d\\'innovations num\u00e9riques. Automatisation, pilotage de projet et exp\u00e9rience digitale.\\\\n\\\\nAgents IA Exp\u00e9rience digitale Conduite de projet\\\\n\\\\n[Nous \u00e9crire](/contact) Mohamm\u00e9dia, Maroc\\\\n\\\\n\u00a9 2026 Hepheos \u2014 Tous droits r\u00e9serv\u00e9s [...] ## Un partenaire ind\u00e9pendant, \u00e0 taille humaine\\\\n\\\\n+15\\\\n\\\\nexperts IA & produit\\\\n\\\\n-40%\\\\n\\\\ntches r\u00e9p\u00e9titives\\\\n\\\\nx3\\\\n\\\\nmise en production\\\\n\\\\n100%\\\\n\\\\nsolutions auditables\\\\n\\\\nNOS ENGAGEMENTS\\\\n\\\\n## Nous pensons grand et nous livrons juste\\\\n\\\\n#### Partir de l\\'enjeu, pas de l\\'outil\\\\n\\\\nUn cadrage court, un cas d\\'usage prioritaire, une valeur mesurable avant tout engagement long.\\\\n\\\\n#### Transf\u00e9rer, pas retenir\\\\n\\\\nDocumentation vivante, mont\u00e9e en comp\u00e9tence de vos \u00e9quipes, autonomie vis\u00e9e d\u00e8s le premier sprint. [...] Logo\\\\n\\\\nCATALYSEUR D\\'INNOVATIONS NUM\u00c9RIQUES\\\\n\\\\n# Repousser le possible par\\\\n\\\\nNous sommes un partenaire ind\u00e9pendant de la transformation num\u00e9rique. Nous concevons des solutions qui d\u00e9passent les attentes \u2014 et qui restent entre les mains de vos \u00e9quipes.\\\\n\\\\nD\u00e9couvrir nos expertises Parler \u00e0 un expert\\\\n\\\\nImage d\\'article \u2014 agents IA en production\\\\n\\\\nREGARD\\\\n\\\\n### Ce que change vraiment un agent IA mis en production\", \"raw_content\": null, \"id\": \"6bd4f4-03\"}, {\"url\": \"https://theorg.com/org/hepheos\", \"title\": \"Hepheos | The Org\", \"score\": 0.4946062, \"content\": \"This company has no teams yet\\\\n\\\\nThis company has no offices yet\\\\n\\\\nSERHANT.\\\\n\\\\n13 followers\\\\n\\\\nMinist\u00e8re de l\\'Int\u00e9rieur\\\\n\\\\n5 followers\\\\n\\\\nFfern\\\\n\\\\n4 followers\\\\n\\\\nBrowserbase\\\\n\\\\n3 followers\\\\n\\\\nLimestone Digital\\\\n\\\\n2 followers\\\\n\\\\nTexas Democratic Party\\\\n\\\\nComfandi\\\\n\\\\n1 follower\\\\n\\\\nRiver Plate\\\\n\\\\nKandel Labs\\\\n\\\\nAKA Logistics\\\\n\\\\nWhizzbridge\\\\n\\\\nMarblism\", \"raw_content\": null, \"id\": \"120ce4-04\"}], \"response_time\": 2.06, \"request_id\": \"7714652d-0597-4d7f-aac9-08ac27284013\"}' name='internet_search' id='26bd3a6e-ed0d-4bef-9507-93a7d522d70f' tool_call_id='WqesmUFyc'"
+    ],
+    "files": {}
+   },
+   "interrupts": []
+  },
+  "seq": 39
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568300990,
+   "data": [
+    {
+     "event": "message-start",
+     "role": "ai",
+     "id": "lc_run--01a24bd0-bb38-7150-8ee3-baf34a550b51",
+     "metadata": {
+      "provider": "mistralai"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 40
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568300990,
+   "data": [
+    {
+     "event": "content-block-start",
+     "index": 0,
+     "content": {
+      "type": "reasoning",
+      "reasoning": ""
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 41
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568300990,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "The"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 42
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301014,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " user wants"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 43
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301018,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " me to:\n1"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 44
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301031,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": ". Plan"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 45
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301045,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " using"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 46
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301062,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " write_todos ("
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 47
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301080,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "but that"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 48
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301094,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " tool doesn"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 49
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301110,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "'t exist -"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 50
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301127,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " I should"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 51
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301137,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " use a"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 52
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301157,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " different"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 53
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301171,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " approach)\n2."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 54
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301184,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " Do an"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 55
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301195,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " internet search"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 56
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301213,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " about what Hephe"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 57
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301228,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "os is\n3"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 58
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301263,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": ". Answer in"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 59
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301263,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " 2 sentences\n\n"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 60
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301274,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "I already"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 61
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301289,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " completed"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 62
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301301,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " the internet search"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 63
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301317,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 64
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301331,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " Let"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 65
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301349,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " me analyze"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 66
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301360,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " the results:\n\n"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 67
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301378,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "From"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 68
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301395,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " the search results,"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 69
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301403,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " I can"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 70
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301419,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " see that:\n-"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 71
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301433,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " Hepheos is"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 72
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301449,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " a digital transformation consult"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 73
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301464,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "ancy based in Moh"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 74
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301479,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "ammedia, Morocco"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 75
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301493,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "\n- They special"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 76
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301506,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "ize in software engineering"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 77
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301520,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": ", AI"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 78
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301537,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": ", automation, and"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 79
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301556,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " cybersecurity\n-"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 80
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301566,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " They offer"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 81
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301582,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " services"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 82
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301605,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " like AI"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 83
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301616,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " agent"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 84
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301630,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " development, automation of"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 85
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301643,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " repetitive"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 86
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301659,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " tasks, project"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 87
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301673,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " management, and digital"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 88
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301689,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " experience"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 89
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301708,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " development"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 90
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301720,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "\n- Their"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 91
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301735,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " tag"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 92
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301751,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "line is"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 93
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301765,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " \"Catalyse"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 94
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301786,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "ur d'inn"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 95
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301798,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "ovations num\u00e9riques"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 96
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301809,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "\" ("
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 97
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301834,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "Catalyst for digital"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 98
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301839,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " innovations"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 99
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301853,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": ")\n- They focus"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 100
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301867,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " on transferring"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 101
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301882,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " skills"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 102
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301898,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " to client"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 103
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301920,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " teams and"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 104
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301940,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " delivering"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 105
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301950,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " measurable value"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 106
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301994,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": "\n\nI"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 107
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301994,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " need to answer"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 108
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568301994,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " in"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 109
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302022,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " 2 sentences."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 110
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302022,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " Let"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 111
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302040,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " me craft"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 112
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302053,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " a concise response based"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 113
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302070,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " on this"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 114
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302089,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 0,
+     "delta": {
+      "type": "reasoning-delta",
+      "reasoning": " information."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 115
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302104,
+   "data": [
+    {
+     "event": "content-block-start",
+     "index": 1,
+     "content": {
+      "type": "text",
+      "text": ""
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 116
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302104,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "**"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 117
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302117,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "Plan"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 118
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302131,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": ":**\n-"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 119
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302147,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " Conduct"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 120
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302162,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " an internet search to"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 121
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302176,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " gather"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 122
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302193,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " information about"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 123
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302211,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " Hepheos.\n"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 124
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302228,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "- S"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 125
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302244,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "ynthesize the findings"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 126
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302257,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " into a concise two"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 127
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302273,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "-sentence answer"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 128
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302299,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": ".\n\n---\n\n"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 129
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302302,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "Hepheos"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 130
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302324,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " is a digital transformation"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 131
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302344,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " consultancy based in"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 132
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302429,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " Mohammedia,"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 133
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302429,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " Morocco, specializing"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 134
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302510,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " in software engineering,"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 135
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302520,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " artificial intelligence,"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 136
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302544,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " automation, and cyber"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 137
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302555,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "security. The"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 138
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302567,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " company provides"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 139
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302582,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " AI-driven"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 140
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302598,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " solutions, project"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 141
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302615,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " management, and"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 142
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302631,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " digital experience development to"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 143
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302654,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " help businesses automate"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 144
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302661,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " processes"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 145
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302676,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " and achieve"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 146
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302693,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " measurable innovation"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 147
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302782,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": " outcomes"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 148
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302782,
+   "data": [
+    {
+     "event": "content-block-delta",
+     "index": 1,
+     "delta": {
+      "type": "text-delta",
+      "text": "."
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 149
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302894,
+   "data": [
+    {
+     "event": "content-block-finish",
+     "index": 0,
+     "content": {
+      "type": "reasoning",
+      "reasoning": "The user wants me to:\n1. Plan using write_todos (but that tool doesn't exist - I should use a different approach)\n2. Do an internet search about what Hepheos is\n3. Answer in 2 sentences\n\nI already completed the internet search. Let me analyze the results:\n\nFrom the search results, I can see that:\n- Hepheos is a digital transformation consultancy based in Mohammedia, Morocco\n- They specialize in software engineering, AI, automation, and cybersecurity\n- They offer services like AI agent development, automation of repetitive tasks, project management, and digital experience development\n- Their tagline is \"Catalyseur d'innovations num\u00e9riques\" (Catalyst for digital innovations)\n- They focus on transferring skills to client teams and delivering measurable value\n\nI need to answer in 2 sentences. Let me craft a concise response based on this information.",
+      "index": 0
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 150
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302894,
+   "data": [
+    {
+     "event": "content-block-finish",
+     "index": 1,
+     "content": {
+      "type": "text",
+      "text": "**Plan:**\n- Conduct an internet search to gather information about Hepheos.\n- Synthesize the findings into a concise two-sentence answer.\n\n---\n\nHepheos is a digital transformation consultancy based in Mohammedia, Morocco, specializing in software engineering, artificial intelligence, automation, and cybersecurity. The company provides AI-driven solutions, project management, and digital experience development to help businesses automate processes and achieve measurable innovation outcomes.",
+      "index": 1
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 151
+ },
+ {
+  "type": "event",
+  "method": "messages",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302895,
+   "data": [
+    {
+     "event": "message-finish",
+     "finish_reason": "stop",
+     "usage": {
+      "input_tokens": 4424,
+      "output_tokens": 280,
+      "total_tokens": 4704
+     },
+     "metadata": {
+      "model_provider": "mistralai",
+      "model_name": "mistral-small-latest",
+      "finish_reason": "stop"
+     }
+    },
+    {
+     "ls_integration": "langchain_chat_model",
+     "lc_versions": {
+      "deepagents": "0.7.43",
+      "langchain-core": "1.8.5",
+      "langchain": "1.5.2",
+      "langchain-mistralai": "1.2.0"
+     },
+     "lc_agent_name": null,
+     "langgraph_step": 4,
+     "langgraph_node": "model",
+     "langgraph_triggers": [
+      "branch:to:model"
+     ],
+     "langgraph_path": [
+      "__pregel_pull",
+      "model"
+     ],
+     "langgraph_checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "checkpoint_ns": "model:6f844600-7677-ed5e-dcc7-6af4f8b9a4b4",
+     "ls_provider": "mistral",
+     "ls_model_name": "mistral-small-latest",
+     "ls_model_type": "chat",
+     "ls_temperature": 0.7,
+     "run_id": "01a24bd0-bb38-7150-8ee3-baf34a550b51"
+    }
+   ]
+  },
+  "seq": 152
+ },
+ {
+  "type": "event",
+  "method": "values",
+  "params": {
+   "namespace": [],
+   "timestamp": 1796568302901,
+   "data": {
+    "messages": [
+     "content='Use write_todos to plan, then do one internet_search about what Hepheos is, then answer in 2 sentences.' additional_kwargs={} response_metadata={} id='9774da8b-4e15-467d-8b08-33b8be17185a'",
+     "content=[{'type': 'reasoning', 'reasoning': 'I need to plan this task first using write_todos, then perform an internet search about what Hepheos is, and finally answer the question in 2 sentences.\\n\\nLet me start by planning with write_todos.', 'index': 0}, {'type': 'text', 'text': \"I'll help you plan this task, search for information about Hepheos, and then provide a concise answer.\", 'index': 1}, {'type': 'tool_call', 'name': 'write_todos', 'args': {'content': '1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.'}, 'id': 'Ya36EjtrJ'}, {'type': 'tool_call', 'name': 'internet_search', 'args': {'query': 'What is Hepheos', 'max_results': 5}, 'id': 'WqesmUFyc'}] additional_kwargs={'tool_calls': [{'id': 'Ya36EjtrJ', 'type': 'function', 'function': {'name': 'write_todos', 'arguments': '{\"content\": \"1. Plan the task: Use write_todos to outline steps.\\\\n2. Perform internet_search about what Hepheos is.\\\\n3. Answer the question in 2 sentences.\"}'}, 'index': 0}, {'id': 'WqesmUFyc', 'type': 'function', 'function': {'name': 'internet_search', 'arguments': '{\"query\": \"What is Hepheos\", \"max_results\": 5}'}, 'index': 1}]} response_metadata={'model_provider': 'mistralai', 'model_name': 'mistral-small-latest', 'finish_reason': 'tool_calls', 'output_version': 'v1'} id='lc_run--01a24bd0-ac85-73aa-ac4b-34b1e5acbcbf' tool_calls=[{'name': 'write_todos', 'args': {'content': '1. Plan the task: Use write_todos to outline steps.\\n2. Perform internet_search about what Hepheos is.\\n3. Answer the question in 2 sentences.'}, 'id': 'Ya36EjtrJ', 'type': 'tool_call'}, {'name': 'internet_search', 'args': {'query': 'What is Hepheos', 'max_results': 5}, 'id': 'WqesmUFyc', 'type': 'tool_call'}] invalid_tool_calls=[] usage_metadata={'input_tokens': 2772, 'output_tokens': 140, 'total_tokens': 2912}",
+     "content='Error: write_todos is not a valid tool, try one of [ls, read_file, write_file, edit_file, delete, glob, grep, execute, task, internet_search].' name='write_todos' id='b57193d2-4c87-47b6-887b-f65354fb0217' tool_call_id='Ya36EjtrJ' status='error'",
+     "content='{\"query\": \"What is Hepheos\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.cbinsights.com/company/hepheos\", \"title\": \"Hepheos - Products, Competitors, Financials, Employees, Headquarters Locations\", \"score\": 0.8484707, \"content\": \"## About Hepheos\\\\n\\\\nHepheos is a digital transformation consultancy that provides services in software engineering, artificial intelligence, automation, and cybersecurity. The company offers agile project management, software development and integration, AI development and integration, and cybersecurity development and integration. Hepheos serves sectors that require digital solutions in software engineering, AI, automation, and cybersecurity. It is based in Mohammedia, Morocco. [...] ## Headquarters Location\\\\n\\\\nPlace Mohamed V\\\\n\\\\nMohammedia,\\\\n\\\\nMorocco\\\\n\\\\nLoading...\\\\n\\\\nLoading...\\\\n\\\\n### Hepheos Frequently Asked Questions (FAQ)\\\\n\\\\n- Where is Hepheos\\'s headquarters?\\\\n  \\\\n  Hepheos\\'s headquarters is located at Place Mohamed V, Mohammedia.\\\\n- Who are Hepheos\\'s competitors?\\\\n  \\\\n  Competitors of Hepheos include Obelance, Genesis Digital Solutions, Aprendio, Ember AI, Stellar and 7 more.\\\\n\\\\nLoading...\\\\n\\\\nLoading... [...] Hepheos company logo\\\\n\\\\n# Hepheos\\\\n\\\\nhepheos.com\\\\n\\\\n## About Hepheos\", \"raw_content\": null, \"id\": \"170314-00\"}, {\"url\": \"https://tavily.com/knowledge/company/m5ZWeupAy2TX\", \"title\": \"Hepheos\", \"content\": \"# Hepheos\\\\nID: m5ZWeupAy2TX\\\\nWebsite: www.hepheos.com\\\\nHeadquarters: Mohammedia, Morocco\\\\nLinkedIn: www.linkedin.com/company/hepheos \u00b7 47 followers\\\\nIndustry: IT Services and IT Consulting\\\\nCompany type: Partnership\\\\nBusiness model: B2B\\\\nSaaS: no\\\\nDescription: Hepheos is an independent partner in digital transformation, providing AI solutions to address the challenges of businesses. [...] ## Products and services\\\\nBusiness areas: Artificial Intelligence Consulting, Digital Transformation Services, Business Process Automation, Digital Experience Development\\\\nProducts: AI Agent Development and Deployment, Document Extraction Automation, Request Qualification Automation, Level 1 Support Automation, Reporting Automation, Project Management and Governance Services, Digital Portal Development, Customer Portal Development, Partner Portal Development, Intranet Development [...] ## Technology\\\\n- Detected: 3\\\\n- grafana \u00b7 last seen 2026-08-10\\\\n- docker \u00b7 last seen 2026-08-10\\\\n- prometheus \u00b7 last seen 2026-08-10\\\\n\\\\n## Reputation\\\\n- Open roles: 0\", \"score\": 0.82741016, \"raw_content\": null, \"id\": \"062ebf-01\"}, {\"url\": \"https://hepheos.com/contact\", \"title\": \"Contact - Hepheos\", \"score\": 0.713731, \"content\": \"Logo\\\\n\\\\nCatalyseur d\\'innovations num\u00e9riques. Automatisation, pilotage de projet et exp\u00e9rience digitale.\\\\n\\\\nEXPERTISES\\\\n\\\\nAgents IA Exp\u00e9rience digitale Conduite de projet\\\\n\\\\n[Nous \u00e9crire](/contact) Mohamm\u00e9dia, Maroc\\\\n\\\\n\u00a9 2026 Hepheos \u2014 Tous droits r\u00e9serv\u00e9s [...] Logo\\\\n\\\\n# Engageons le dialogue\\\\n\\\\nD\u00e9crivez votre besoin \u00e0 notre IA conversationnelle : elle vous oriente, qualifie votre projet et pr\u00e9pare l\\'\u00e9change avec nos experts.\\\\n\\\\n### Suivez-nous\\\\n\\\\nNos publications, offres et retours d\\'exp\u00e9rience, l\u00e0 o\u00f9 vous \u00eates d\u00e9j\u00e0.\\\\n\\\\n   LinkedIn Actualit\u00e9s & publications\\\\n\\\\nNOS IMPLANTATIONS\\\\n\\\\n### Deux bureaux, une seule \u00e9quipe\\\\n\\\\nNos consultants travaillent en continuit\u00e9 entre le Maroc et la France, sur le m\u00eame fuseau de travail.\\\\n\\\\nLogo\", \"raw_content\": null, \"id\": \"92c1bd-02\"}, {\"url\": \"https://hepheos.com\", \"title\": \"L\\'Intelligence Artificielle au service de vos \u00e9quipes - Hepheos\", \"score\": 0.7068991, \"content\": \"Logo\\\\n\\\\nCatalyseur d\\'innovations num\u00e9riques. Automatisation, pilotage de projet et exp\u00e9rience digitale.\\\\n\\\\nAgents IA Exp\u00e9rience digitale Conduite de projet\\\\n\\\\n[Nous \u00e9crire](/contact) Mohamm\u00e9dia, Maroc\\\\n\\\\n\u00a9 2026 Hepheos \u2014 Tous droits r\u00e9serv\u00e9s [...] ## Un partenaire ind\u00e9pendant, \u00e0 taille humaine\\\\n\\\\n+15\\\\n\\\\nexperts IA & produit\\\\n\\\\n-40%\\\\n\\\\ntches r\u00e9p\u00e9titives\\\\n\\\\nx3\\\\n\\\\nmise en production\\\\n\\\\n100%\\\\n\\\\nsolutions auditables\\\\n\\\\nNOS ENGAGEMENTS\\\\n\\\\n## Nous pensons grand et nous livrons juste\\\\n\\\\n#### Partir de l\\'enjeu, pas de l\\'outil\\\\n\\\\nUn cadrage court, un cas d\\'usage prioritaire, une valeur mesurable avant tout engagement long.\\\\n\\\\n#### Transf\u00e9rer, pas retenir\\\\n\\\\nDocumentation vivante, mont\u00e9e en comp\u00e9tence de vos \u00e9quipes, autonomie vis\u00e9e d\u00e8s le premier sprint. [...] Logo\\\\n\\\\nCATALYSEUR D\\'INNOVATIONS NUM\u00c9RIQUES\\\\n\\\\n# Repousser le possible par\\\\n\\\\nNous sommes un partenaire ind\u00e9pendant de la transformation num\u00e9rique. Nous concevons des solutions qui d\u00e9passent les attentes \u2014 et qui restent entre les mains de vos \u00e9quipes.\\\\n\\\\nD\u00e9couvrir nos expertises Parler \u00e0 un expert\\\\n\\\\nImage d\\'article \u2014 agents IA en production\\\\n\\\\nREGARD\\\\n\\\\n### Ce que change vraiment un agent IA mis en production\", \"raw_content\": null, \"id\": \"6bd4f4-03\"}, {\"url\": \"https://theorg.com/org/hepheos\", \"title\": \"Hepheos | The Org\", \"score\": 0.4946062, \"content\": \"This company has no teams yet\\\\n\\\\nThis company has no offices yet\\\\n\\\\nSERHANT.\\\\n\\\\n13 followers\\\\n\\\\nMinist\u00e8re de l\\'Int\u00e9rieur\\\\n\\\\n5 followers\\\\n\\\\nFfern\\\\n\\\\n4 followers\\\\n\\\\nBrowserbase\\\\n\\\\n3 followers\\\\n\\\\nLimestone Digital\\\\n\\\\n2 followers\\\\n\\\\nTexas Democratic Party\\\\n\\\\nComfandi\\\\n\\\\n1 follower\\\\n\\\\nRiver Plate\\\\n\\\\nKandel Labs\\\\n\\\\nAKA Logistics\\\\n\\\\nWhizzbridge\\\\n\\\\nMarblism\", \"raw_content\": null, \"id\": \"120ce4-04\"}], \"response_time\": 2.06, \"request_id\": \"7714652d-0597-4d7f-aac9-08ac27284013\"}' name='internet_search' id='26bd3a6e-ed0d-4bef-9507-93a7d522d70f' tool_call_id='WqesmUFyc'",
+     "content=[{'type': 'reasoning', 'reasoning': 'The user wants me to:\\n1. Plan using write_todos (but that tool doesn\\'t exist - I should use a different approach)\\n2. Do an internet search about what Hepheos is\\n3. Answer in 2 sentences\\n\\nI already completed the internet search. Let me analyze the results:\\n\\nFrom the search results, I can see that:\\n- Hepheos is a digital transformation consultancy based in Mohammedia, Morocco\\n- They specialize in software engineering, AI, automation, and cybersecurity\\n- They offer services like AI agent development, automation of repetitive tasks, project management, and digital experience development\\n- Their tagline is \"Catalyseur d\\'innovations num\u00e9riques\" (Catalyst for digital innovations)\\n- They focus on transferring skills to client teams and delivering measurable value\\n\\nI need to answer in 2 sentences. Let me craft a concise response based on this information.', 'index': 0}, {'type': 'text', 'text': '**Plan:**\\n- Conduct an internet search to gather information about Hepheos.\\n- Synthesize the findings into a concise two-sentence answer.\\n\\n---\\n\\nHepheos is a digital transformation consultancy based in Mohammedia, Morocco, specializing in software engineering, artificial intelligence, automation, and cybersecurity. The company provides AI-driven solutions, project management, and digital experience development to help businesses automate processes and achieve measurable innovation outcomes.', 'index': 1}] additional_kwargs={} response_metadata={'model_provider': 'mistralai', 'model_name': 'mistral-small-latest', 'finish_reason': 'stop', 'output_version': 'v1'} id='lc_run--01a24bd0-bb38-7150-8ee3-baf34a550b51' tool_calls=[] invalid_tool_calls=[] usage_metadata={'input_tokens': 4424, 'output_tokens': 280, 'total_tokens': 4704}"
+    ],
+    "files": {}
+   },
+   "interrupts": []
+  },
+  "seq": 153
+ }
+]
