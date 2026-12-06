@@ -1,6 +1,7 @@
 from deepagents import create_deep_agent
 from langchain_mistralai import ChatMistralAI
 
+from rag_system.middleware.current_date import CurrentDateMiddleware
 from rag_system.tools.internet_search import internet_search
 
 research_instructions = """You are an expert researcher. Your job is to conduct thorough research and then write a polished report.
@@ -21,4 +22,5 @@ agent = create_deep_agent(
     model=model,
     tools=[internet_search],
     system_prompt=research_instructions,
+    middleware=[CurrentDateMiddleware()],
 )
