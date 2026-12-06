@@ -1,21 +1,28 @@
 import { InputGroup, InputGroupAddon, InputGroupButton, InputGroupTextarea } from "@/components/ui/input-group";
 import ChatAttachments from "@/features/chat/components/chat-attachments";
 import { cn } from "@/lib/utils";
-import { ArrowUpIcon } from "lucide-react";
+import { ArrowUpIcon, SquareIcon } from "lucide-react";
 import { useRef } from "react";
 
 interface ChatComposerProps {
     value: string;
     canSend: boolean;
+    busy: boolean;
+    onStop: () => void;
     onChange: (value: string) => void;
     onSubmit: () => void;
 }
 
-export default function ChatComposer({ value, canSend, onChange, onSubmit }: ChatComposerProps) {
+export default function ChatComposer({ value, canSend, busy, onStop, onChange, onSubmit }: ChatComposerProps) {
     const formRef = useRef<HTMLFormElement>(null);
     const hasLineBreak = value.includes("\n");
 
-    const sendButton = (
+    const sendButton = busy ? (
+        <InputGroupButton type="button" variant="default" size="icon-sm" onClick={onStop} className="ml-auto">
+            <SquareIcon />
+            <span className="sr-only">Stop generating</span>
+        </InputGroupButton>
+    ) : (
         <InputGroupButton type="submit" variant="default" size="icon-sm" disabled={!canSend} className="ml-auto">
             <ArrowUpIcon />
             <span className="sr-only">Send</span>

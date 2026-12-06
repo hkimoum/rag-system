@@ -11,11 +11,22 @@ import ChatMessages from "@/features/chat/components/chat-messages";
 import { useState } from "react";
 
 export default function ChatInterface() {
-    const { messages, sendMessage, status } = useChat<ChatMessage>({
+    const { messages, sendMessage, setMessages, status, stop } = useChat<ChatMessage>({
         transport: new DefaultChatTransport({
             api: `${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000"}/api/chat`,
         }),
+        onFinish: ({ message, isAbort }) => {
+            if (isAbort) markMessageStopped(message.id);
+        },
     });
+
+    function markMessageStopped(messageId: string) {
+        setMessages(current =>
+            current.map(message =>
+                message.id === messageId ? { ...message, metadata: { ...message.metadata, stopped: true } } : message
+            )
+        );
+    }
 
     const [userMessage, setUserMessage] = useState("");
     const busy = status === "submitted" || status === "streaming";
@@ -39,6 +50,8 @@ export default function ChatInterface() {
                         <ChatComposer
                             value={userMessage}
                             canSend={canSend}
+                            busy={busy}
+                            onStop={stop}
                             onChange={setUserMessage}
                             onSubmit={onSubmit}
                         />

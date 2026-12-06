@@ -10,10 +10,10 @@ import ToolRow from "@/features/chat/components/tool-row";
 import { groupMessageParts } from "@/lib/utils/group-message-parts";
 import { isToolUIPart } from "ai";
 
-function TracePart({ part, running }: { part: ChatPart; running: boolean }) {
+function TracePart({ part, running, stopped }: { part: ChatPart; running: boolean; stopped: boolean }) {
     if (part.type === "reasoning") return <ReasoningRow text={part.text} running={running && part.state === "streaming"} />;
     if (part.type === "data-todos") return <PlanRow todos={part.data} streaming={running} />;
-    if (isToolUIPart(part)) return <ToolRow part={part} streaming={running} />;
+    if (isToolUIPart(part)) return <ToolRow part={part} streaming={running} stopped={stopped} />;
     return null;
 }
 
@@ -48,7 +48,7 @@ export default function AssistantMessageItem({ message, isStreaming }: { message
                         block.kind === "trace" ? (
                             <Trace key={index}>
                                 {block.parts.map((part, partIndex) => (
-                                    <TracePart key={partIndex} part={part} running={isStreaming} />
+                                    <TracePart key={partIndex} part={part} running={isStreaming} stopped={message.metadata?.stopped === true} />
                                 ))}
                             </Trace>
                         ) : (
