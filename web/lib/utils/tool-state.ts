@@ -3,15 +3,14 @@ import type { DynamicToolUIPart, ToolUIPart } from "ai";
 
 type ToolPart = ToolUIPart | DynamicToolUIPart;
 
-export function describeToolState(part: ToolPart) {
-    switch (part.state) {
-        case "output-available":
-            return { verb: "Ran", status: undefined, body: formatValueAsText(part.output) };
-        case "output-error":
-            return { verb: "Failed to run", status: "error" as const, body: part.errorText };
-        case "output-denied":
-            return { verb: "Denied", status: "error" as const, body: "The tool call was denied." };
-        default:
-            return { verb: "Running", status: "running" as const, body: undefined };
-    }
+function isDenied(part: ToolPart) {
+    return part.state === "output-denied" || (part.state === "approval-responded" && !part.approval.approved);
+}
+
+export function describeToolState(part: ToolPart, streaming: boolean) {
+    if (isDenied(part)) return { verb: "Denied", status: undefined, body: undefined };
+    if (part.state === "output-available") return { verb: "Ran", status: undefined, body: formatValueAsText(part.output) };
+    if (part.state === "output-error") return { verb: "Failed to run", status: "error" as const, body: part.errorText };
+    if (streaming) return { verb: "Running", status: "running" as const, body: undefined };
+    return { verb: "Failed to run", status: "error" as const, body: undefined };
 }

@@ -12,8 +12,8 @@ import { isToolUIPart } from "ai";
 
 function TracePart({ part, running }: { part: ChatPart; running: boolean }) {
     if (part.type === "reasoning") return <ReasoningRow text={part.text} running={running && part.state === "streaming"} />;
-    if (part.type === "data-todos") return <PlanRow todos={part.data} />;
-    if (isToolUIPart(part)) return <ToolRow part={part} />;
+    if (part.type === "data-todos") return <PlanRow todos={part.data} streaming={running} />;
+    if (isToolUIPart(part)) return <ToolRow part={part} streaming={running} />;
     return null;
 }
 
@@ -34,7 +34,9 @@ function PartBlock({ part }: { part: ChatPart }) {
 }
 
 export default function AssistantMessageItem({ message, isStreaming }: { message: ChatMessage; isStreaming: boolean }) {
-    const sources = message.parts.filter(part => part.type === "source-url");
+    const sources = message.parts
+        .filter(part => part.type === "source-url")
+        .filter((part, index, all) => all.findIndex(other => other.url === part.url) === index);
     const blocks = groupMessageParts(message.parts);
     if (blocks.length === 0 && sources.length === 0) return null;
 

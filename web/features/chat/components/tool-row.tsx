@@ -9,14 +9,15 @@ import {
 } from "@/components/ui/trace";
 import { describeToolState } from "@/lib/utils/tool-state";
 import { getToolName, type DynamicToolUIPart, type ToolUIPart } from "ai";
-import { BanIcon, TerminalIcon } from "lucide-react";
+import { TerminalIcon } from "lucide-react";
 
-export default function ToolRow({ part }: { part: ToolUIPart | DynamicToolUIPart }) {
-    const { verb, status, body } = describeToolState(part);
-    const icon = part.state === "output-denied" ? <BanIcon /> : <TerminalIcon />;
+export default function ToolRow({ part, streaming }: { part: ToolUIPart | DynamicToolUIPart; streaming: boolean }) {
+    const { verb, status, body } = describeToolState(part, streaming);
     const line = (
         <TraceLine status={status}>
-            <TraceIcon>{icon}</TraceIcon>
+            <TraceIcon>
+                <TerminalIcon />
+            </TraceIcon>
             <TraceTitle>
                 {verb} {getToolName(part)}
                 {part.input ? ` with ${JSON.stringify(part.input)}` : ""}
@@ -27,7 +28,7 @@ export default function ToolRow({ part }: { part: ToolUIPart | DynamicToolUIPart
     if (body === undefined) return line;
 
     return (
-        <TraceCollapsible>
+        <TraceCollapsible defaultOpen={part.state === "output-error"}>
             <TraceCollapsibleTrigger>{line}</TraceCollapsibleTrigger>
             <TraceCollapsibleContent>
                 <CodeBlock size="sm">

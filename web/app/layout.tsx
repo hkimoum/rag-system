@@ -1,9 +1,10 @@
-import AppSidebar from "@/components/app-sidebar";
-import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
+import AppShell from "@/components/app-shell";
+import PersistedAppShell from "@/components/persisted-app-shell";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import type { Metadata } from "next";
 import { ThemeProvider } from "next-themes";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { Suspense } from "react";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 
@@ -30,10 +31,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <body className="min-h-full flex flex-col">
                 <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
                     <TooltipProvider>
-                        <SidebarProvider>
-                            <AppSidebar />
-                            <SidebarInset>{children}</SidebarInset>
-                        </SidebarProvider>
+                        <Suspense fallback={<AppShell defaultOpen>{children}</AppShell>}>
+                            <PersistedAppShell>{children}</PersistedAppShell>
+                        </Suspense>
                     </TooltipProvider>
                 </ThemeProvider>
             </body>
