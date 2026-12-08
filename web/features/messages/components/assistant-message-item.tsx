@@ -1,17 +1,23 @@
 import { Markdown } from "@/components/markdown";
-import { Message, MessageContent } from "@/components/ui/message";
+import { Message, MessageContent, MessageFooter } from "@/components/ui/message";
 import { MessageScrollerItem } from "@/components/ui/message-scroller";
+import { Source, SourceContent, SourceTrigger } from "@/components/ui/source";
 import { Trace } from "@/components/ui/trace";
 import type { ChatMessage, ChatPart } from "@/features/chat/chat.types";
 import PlanRow from "@/features/chat/components/plan-row";
 import ReasoningRow from "@/features/chat/components/reasoning-row";
-import SourcesRow from "@/features/chat/components/sources-row";
 import ToolRow from "@/features/chat/components/tool-row";
+import { getMessageText } from "@/lib/ai";
 import { groupMessageParts } from "@/lib/utils/group-message-parts";
 import { isToolUIPart } from "ai";
+import { RefreshCcwIcon } from "lucide-react";
+import CopyMessageAction from "./copy-message-action";
+import FeedbackMessageAction from "./feedback-message-action";
+import MessageAction from "./message-action";
 
 function TracePart({ part, running, stopped }: { part: ChatPart; running: boolean; stopped: boolean }) {
-    if (part.type === "reasoning") return <ReasoningRow text={part.text} running={running && part.state === "streaming"} />;
+    if (part.type === "reasoning")
+        return <ReasoningRow text={part.text} running={running && part.state === "streaming"} />;
     if (part.type === "data-todos") return <PlanRow todos={part.data} streaming={running} />;
     if (isToolUIPart(part)) return <ToolRow part={part} streaming={running} stopped={stopped} />;
     return null;
@@ -33,7 +39,13 @@ function PartBlock({ part }: { part: ChatPart }) {
     return null;
 }
 
-export default function AssistantMessageItem({ message, isStreaming }: { message: ChatMessage; isStreaming: boolean }) {
+interface AssistantMessageItemProps {
+    message: ChatMessage;
+    isStreaming: boolean;
+    regenerate: () => void;
+}
+
+export default function AssistantMessageItem({ message, isStreaming, regenerate }: AssistantMessageItemProps) {
     const sources = message.parts
         .filter(part => part.type === "source-url")
         .filter((part, index, all) => all.findIndex(other => other.url === part.url) === index);
@@ -48,18 +60,39 @@ export default function AssistantMessageItem({ message, isStreaming }: { message
                         block.kind === "trace" ? (
                             <Trace key={index}>
                                 {block.parts.map((part, partIndex) => (
-                                    <TracePart key={partIndex} part={part} running={isStreaming} stopped={message.metadata?.stopped === true} />
+                                    <TracePart
+                                        key={partIndex}
+                                        part={part}
+                                        running={isStreaming}
+                                        stopped={message.metadata?.stopped === true}
+                                    />
                                 ))}
                             </Trace>
                         ) : (
                             <PartBlock key={index} part={block.part} />
-                        )
+                        ),
                     )}
                     {sources.length > 0 && (
-                        <Trace>
-                            <SourcesRow sources={sources} />
-                        </Trace>
+                        // <Trace>
+                        //     <SourcesRow sources={sources} />
+                        // </Trace>
+
+                        <div className="flex flex-wrap gap-2">
+                            {sources.map(source => (
+                                <Source href={source.url} key={source.url}>
+                                    <SourceTrigger showFavicon />
+                                    <SourceContent title={source.title ?? "Source"} description="" />
+                                </Source>
+                            ))}
+                        </div>
                     )}
+                    <MessageFooter className="px-0">
+                        <CopyMessageAction message={getMessageText(message)} />
+                        <FeedbackMessageAction />
+                        <MessageAction onClick={regenerate} label="Retry" disabled={isStreaming}>
+                            <RefreshCcwIcon />
+                        </MessageAction>
+                    </MessageFooter>
                 </MessageContent>
             </Message>
         </MessageScrollerItem>
