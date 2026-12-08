@@ -11,7 +11,7 @@ from typing import Any
 
 from rag_system.utils.langchain_events import event_payload
 from rag_system.utils.media import media_block_to_file_chunk
-from rag_system.utils.tool_output import sources_from_tool_content, tool_message_content, tool_message_failed
+from rag_system.utils.tool_output import references_from_tool_content, tool_message_content, tool_message_failed
 
 Chunk = dict[str, Any]
 
@@ -265,9 +265,9 @@ class UIMessageStreamMapper:
         chunks: list[Chunk] = [
             {"type": "tool-output-available", "toolCallId": tool_call_id, "output": output, **provider_flag}
         ]
-        for source in sources_from_tool_content(output):
-            if source["url"] not in self.source_urls_seen:
-                chunks.append(self._source(source["url"], source["title"]))
+        for reference in references_from_tool_content(output).values():
+            if reference["url"] not in self.source_urls_seen:
+                chunks.append(self._source(reference["url"], reference["title"]))
         return chunks
 
     def _source(self, url: str, title: str | None) -> Chunk:
