@@ -11,8 +11,8 @@ import { describeToolState } from "@/lib/utils/tool-state";
 import { getToolName, type DynamicToolUIPart, type ToolUIPart } from "ai";
 import { TerminalIcon } from "lucide-react";
 
-export default function ToolRow({ part, streaming }: { part: ToolUIPart | DynamicToolUIPart; streaming: boolean }) {
-    const { verb, status, body } = describeToolState(part, streaming);
+export default function ToolRow({ part, streaming, stopped }: { part: ToolUIPart | DynamicToolUIPart; streaming: boolean; stopped: boolean }) {
+    const { verb, status, body } = describeToolState(part, streaming, stopped);
     const line = (
         <TraceLine status={status}>
             <TraceIcon>

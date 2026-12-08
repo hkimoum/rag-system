@@ -29,15 +29,12 @@ def tool_message_failed(tool_output: Any) -> bool:
     return status == "error"
 
 
-def sources_from_tool_content(content: Any) -> list[dict[str, str]]:
-    """Find Tavily-style `{"results": [{"url", "title"}]}` in a decoded tool result."""
+def references_from_tool_content(content: Any) -> dict[int, dict[str, str]]:
+    """Find Mistral-style references, `{"<id>": {"url", "title", ...}}`, in a decoded tool result."""
     if not isinstance(content, dict):
-        return []
-    search_results = content.get("results")
-    if not isinstance(search_results, list):
-        return []
-    return [
-        {"url": search_result["url"], "title": search_result.get("title") or search_result["url"]}
-        for search_result in search_results
-        if isinstance(search_result, dict) and isinstance(search_result.get("url"), str)
-    ]
+        return {}
+    return {
+        int(reference_id): {"url": reference["url"], "title": reference.get("title") or reference["url"]}
+        for reference_id, reference in content.items()
+        if reference_id.isdigit() and isinstance(reference, dict) and isinstance(reference.get("url"), str)
+    }

@@ -11,9 +11,10 @@ import UserMessageItem from "@/features/messages/components/user-message-item";
 interface MessagesListProps {
     messages: ChatMessage[];
     busy: boolean;
+    regenerate: () => void;
 }
 
-export default function MessagesList({ messages, busy }: MessagesListProps) {
+export default function MessagesList({ messages, busy, regenerate }: MessagesListProps) {
     const lastMessage = messages.at(-1);
 
     return (
@@ -24,7 +25,7 @@ export default function MessagesList({ messages, busy }: MessagesListProps) {
                         message.role === "user" ? (
                             <UserMessageItem key={message.id} message={message} />
                         ) : message.role === "assistant" ? (
-                            <AssistantMessageItem key={message.id} message={message} isStreaming={busy && message === lastMessage} />
+                            <AssistantMessageItem key={message.id} message={message} isStreaming={busy && message === lastMessage} regenerate={regenerate}/>
                         ) : null
                     )}
                 </MessageScrollerContent>
