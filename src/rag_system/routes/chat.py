@@ -24,3 +24,15 @@ async def chat(request: ChatRequest, response: Response) -> AsyncIterator[Server
         yield ServerSentEvent(data=chunk)
 
     yield ServerSentEvent(raw_data="[DONE]")
+
+@router.post("/chat/naive", response_class=EventSourceResponse)
+async def chat_naive(request: ChatRequest, response: Response) -> AsyncIterator[ServerSentEvent]:
+    """Run the agent and stream its events as an AI SDK UI message stream."""
+    response.headers["x-vercel-ai-ui-message-stream"] = "v1"
+
+    agent_input = {"messages": [{"role": "user", "content": last_user_text(request.messages)}]}
+
+    async for chunk in await agent.astream_events(agent_input, version="v3"):
+        yield ServerSentEvent(data=chunk)
+
+    yield ServerSentEvent(raw_data="[DONE]")

@@ -15,7 +15,6 @@ Use this to run an internet search for a given query. You can specify the max nu
 
 model = ChatMistralAI(
     model="mistral-small-latest",
-    reasoning_effort="high",
 )
 
 agent = create_deep_agent(
